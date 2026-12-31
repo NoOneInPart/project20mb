@@ -1,0 +1,18 @@
+* text=auto
+
+# Keep shell scripts LF so Gradle wrapper runs cleanly on Linux/macOS CI
+*.sh text eol=lf
+gradlew text eol=lf
+
+# Keep Windows batch scripts CRLF
+*.bat text eol=crlf
+gradlew.bat text eol=crlf
+
+# Binary files
+*.png binary
+*.webp binary
+*.jpg binary
+*.jpeg binary
+*.jar binary
+*.ttf binary
+*.otf binary
